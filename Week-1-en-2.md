@@ -52,5 +52,5 @@ Wij hebben als groep gekozen om of met de terminal te gaan werken en als backup 
 
 # Laravel Repo
 Gedaan door: Jasper Ebeli
-[Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]
 
+Ik heb de repo lokaal op mijn werk computer gezet. Ik heb een nieuwe laravel applicatie aangemaakt op de versie 5.8 met behulp van composer en deze in de Git pepo map gezet. Ik heb getest of de laravel applicatie werkte en daarna een commit gemaakt ervan. Deze commit heb ik naar de master branch gepusht en staat nu voor iedereen klaar.
