@@ -20,6 +20,7 @@ Gedaan door: Jasper Ebeli
 * Kan een cursus aanvragen.
 * Contact opnemen met een medewerker.
 
+
 **Admin:**
 * Kan inloggen.
 * Kan posts maken. 
@@ -28,6 +29,7 @@ Gedaan door: Jasper Ebeli
 * Kan content zien.
 * Kan een cursus aanvragen.
 * Contact opnemen met een medewerker.
+
 
 **Gebruiker:**
 * Kan de website bekijken.
