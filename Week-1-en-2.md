@@ -7,18 +7,48 @@ Gedaan door: Maurice Koster
 Vermeld hieronder of dat gebeurd is en hoe dat ging]
 
 # Actoren en rechten
-Gedaan door: 
-[Zet hieronder de tabel met actoren die je vorige week gemaakt hebt.]
+Gedaan door: Jasper Ebeli
+
+**SuperAdmin: **
+* Kan accounts beheren.
+* Kan content aanpassen op de website.
+* Kan inloggen.
+* Kan posts maken. 
+* Kan de website bekijken.
+* Kan posts lezen.
+* Kan content zien.
+* Kan een cursus aanvragen.
+* Contact opnemen met een medewerker.
+
+**Admin: **
+* Kan inloggen.
+* Kan posts maken. 
+* Kan de website bekijken.
+* Kan posts lezen.
+* Kan content zien.
+* Kan een cursus aanvragen.
+* Contact opnemen met een medewerker.
+
+**Gebruiker:**
+* Kan de website bekijken.
+* Kan posts lezen.
+* Kan content zien.
+* Kan een cursus aanvragen.
+* Contact opnemen met een medewerker.
 
 # Evaluatie Oefen-repository aanmaken
-Gedaan door: 
-[Evalueer dan als groep hoe het gegaan is. Wat ging goed en wat niet? Hoe hebben jullie problemen opgelost? Welke afspraken hebben jullie gemaakt? Welke desktop app hebben jullie gekozen en waarom? Hoe is jullie kennis van github? Hebben jullie LinkedinLearning cursus gebruikt (https://www.linkedin.com/learning/learning-github) ? Waarom wel of niet?]
+Gedaan door: Gijs Bakker
+
+Het toevoegen van de repo ging goed. Helaas is de laravel applicatie 1 niveau lager gekomen dan gewild, dit maakt niet heel veel uit maar ziet er niet netjes uit. We zijn met ze 3e gaan overleggen hoe we iets gaan oplossen en zijn er met na iedereens mening uitgekomen. We hebben gekozen om de terminal te gebruiken voor dit. Omdat het een stuk sneller en schoner eruit ziet. Hiernaast hebben we als back-up github desktop gekozen omdat we daar al eens mee hebben gewerkt.
+Onze kennis van github is redelijk goed, we hebben er namelijk al veel van gewerkt. Wij hebben niet gebruik gemaakt van LinkedinLearning voorheen omdat we heel veel kennis en veel ervaring van git hebben.
+
 
 # Desktop App
-Gedaan door: 
-[Kies als groep een desktop app die jullie willen gebruiken (github desktop, gitkraken et cetera). Vermeld hier welke je gekozen hebben en waarom]
+Gedaan door: Alle leden Groep 1
+
+Wij hebben als groep gekozen om of met de terminal te gaan werken en als backup github desktop.
 
 # Laravel Repo
-Gedaan door: 
+Gedaan door: Jasper Ebeli
 [Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]
 
