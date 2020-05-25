@@ -1,7 +1,7 @@
 Zie document: Project 8 Backend 01 Oriëntatie
 
 # Takenlijst
-Gedaan door: 
+Gedaan door: Maurice Koster
 [In Github kun je Kanban boards aanmaken, een soort Trello Boards. Je vindt dit bovenaan in het menu onder Projects. Er is een board aangemaakt met als naam Takenlijst. Zet hierin de takenlijst die je vorige week gemaakt hebt. Iedere taak moet kort zijn (binnen een paar uur te realiseren) en gekoppeld worden aan 1 persoon. 
 Vermeld hieronder of dat gebeurd is en hoe dat ging]
 
