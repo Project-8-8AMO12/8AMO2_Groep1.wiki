@@ -9,7 +9,7 @@ Vermeld hieronder of dat gebeurd is en hoe dat ging]
 # Actoren en rechten
 Gedaan door: Jasper Ebeli
 
-**SuperAdmin: **
+**SuperAdmin:**
 * Kan accounts beheren.
 * Kan content aanpassen op de website.
 * Kan inloggen.
@@ -20,7 +20,7 @@ Gedaan door: Jasper Ebeli
 * Kan een cursus aanvragen.
 * Contact opnemen met een medewerker.
 
-**Admin: **
+**Admin:**
 * Kan inloggen.
 * Kan posts maken. 
 * Kan de website bekijken.
