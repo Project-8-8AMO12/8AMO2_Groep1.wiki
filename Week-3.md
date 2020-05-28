@@ -1,5 +1,6 @@
-# Naam1
+# Jasper Ebeli
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb de basis laravel app toegevoegd aan de git repo.
 
 **Wat ga je vandaag doen?**
 
