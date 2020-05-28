@@ -1,4 +1,12 @@
-# Jasper Ebeli
+# Maurice
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+**Wat ga je vandaag doen?**
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+
+# Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 Ik heb de basis laravel app toegevoegd aan de git repo.
 
@@ -7,15 +15,7 @@ Ik heb de basis laravel app toegevoegd aan de git repo.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam2 
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
-# Naam3
+# Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
