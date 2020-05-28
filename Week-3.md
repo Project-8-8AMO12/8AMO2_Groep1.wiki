@@ -1,11 +1,14 @@
 # Maurice
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 Ik heb vorige week de takenlijst gevuld.
 
 **Wat ga je vandaag doen?**
+
 Ik ga vandaag de database realiseren.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 Ik verwacht geen obstakels het proces is mij duidelijk en indien nodig kan ik mijn team raadplegen.
 
 # Jasper
