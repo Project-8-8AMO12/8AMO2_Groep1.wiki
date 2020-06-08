@@ -8,10 +8,13 @@
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-## Naam2 
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
+Review maken van Database.
+Problemen oplossen van database migraties. (Als team).
+Content maken voor 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
