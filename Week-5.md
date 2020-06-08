@@ -1,12 +1,17 @@
 # Maandag
 
-## Naam1
+## Maurice
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Onderzocht hoe seeders werken.
 
 **Wat ga je vandaag doen?**
 
+Ik ga vandaag content toevoegen aan de database voor de webpagina's die ik ga realiseren.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ik verwacht geen obstakels, als ik een toch een obstakel tegen kom waar ik niet uit kom raad pleeg ik mijn team.
 
 ## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
