@@ -18,6 +18,7 @@ Ik heb de Actoren en rechten gedocumenteerd en netjes in een lijstje aangegeven.
 Ook heb ik de basis laravel 5.8 app toegevoegd aan de repository in de master branch.
 
 **Wat ga je vandaag doen?**
+Bespreken wat we met ze allen gaan doen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
