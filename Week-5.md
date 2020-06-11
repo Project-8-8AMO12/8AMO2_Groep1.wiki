@@ -15,6 +15,7 @@ Ik verwacht geen obstakels, als ik een toch een obstakel tegen kom waar ik niet 
 
 ## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+Onderzocht hoe seeders met migraties werken.
 
 **Wat ga je vandaag doen?**
 Review maken van Database.
@@ -49,13 +50,16 @@ Ik ga vandaag de front-end voor het cms maken
 
 Ik verwacht geen obstakels omdat ik alleen maar front-end ga doen.
 
-## Naam2 
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+We hebben seeders gemaakt die direct alles in de database zet.
 
 **Wat ga je vandaag doen?**
+Ik ga de pagina maken voor "De bijenstal"
+Alles ga ik 100% in orden maken en de content schrijven zodat we straks alleen nog maar alles in het CMS in moeten vullen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee, aangezien het voornamelijk front-end is.
 
 ## Naam3
 **Wat heb je sinds de vorige stand-up gedaan?**
