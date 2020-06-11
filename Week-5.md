@@ -36,13 +36,18 @@ De php artisan heeft tot nu toe niet soepel gewerkt dus ik verwacht een paar err
 
 # Donderdag
 
-## Naam1
+## Maurice
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Ik heb seeders toegevoegd voor de webpagina's: Home, Activiteiten, Cursussen, De vereniging, De winkel, Foto's en video's, Bijengezondheid
 
 **Wat ga je vandaag doen?**
 
+Ik ga vandaag de front-end voor het cms maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ik verwacht geen obstakels omdat ik alleen maar front-end ga doen.
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
