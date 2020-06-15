@@ -27,10 +27,12 @@ Ik ga beginnen met database seeders voor content.
 Als ik even vergeet hoe het werkt moet ik wat video's bekijken.
 De php artisan heeft tot nu toe niet soepel gewerkt dus ik verwacht een paar errors.
 
-## Naam3
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+Sinds vorige start up heb ik de template verbeterd en aan de titles gewerkt.
 
 **Wat ga je vandaag doen?**
+Vandaag ga ik werken aan de nieuws pagina.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -61,9 +63,11 @@ Alles ga ik 100% in orden maken en de content schrijven zodat we straks alleen n
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee, aangezien het voornamelijk front-end is.
 
-## Naam3
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+Sinds vorige stand up heb ik de nieuws pagina afgemaakt, en ben ik aan delen begonnen van alle website pagina's die ik moet maken.
 
 **Wat ga je vandaag doen?**
+Ik ga verder werken aan al deze pagina's die ik moet realiseren
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
