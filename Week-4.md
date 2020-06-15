@@ -19,7 +19,7 @@ Ik verwacht geen problemen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam3
+# Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
 Sinds vorige stand-up heb ik een front-end template gemaakt
 
