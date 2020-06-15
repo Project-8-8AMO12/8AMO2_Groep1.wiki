@@ -27,5 +27,7 @@ Bespreken wat we met ze allen gaan doen.
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
+Vandaag ga ik beginnen aan een Laravel front-end template.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels bij wat ik nu allemaal moet gaan doen.
