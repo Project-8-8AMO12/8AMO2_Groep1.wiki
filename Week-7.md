@@ -13,7 +13,7 @@ Ik ga vandaag de back-end van het CMS maken en veel content seeders toevoegen vo
 
 De backend van het CMS zou misschien een beetje lastig kunnen zijn maar ik verwacht niet iets tegen te komen wat ik niet kan maken.
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
