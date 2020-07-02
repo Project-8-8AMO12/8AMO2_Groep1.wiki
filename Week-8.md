@@ -47,10 +47,13 @@ Ik verwacht geen problemen misschien hier en daar een conflict maar niet iets wa
 
 ## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+Aan het CMS gewerkt.
 
 **Wat ga je vandaag doen?**
+Laatste kapotte functies van het CMS maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ja. Ik kan niet de child van de childNode aanspreken.
 
 ## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
